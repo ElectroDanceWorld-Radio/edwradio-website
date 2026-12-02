@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import { getDictionary } from './dictionaries';
 import Hero from './components/Hero';
 import WelcomeSection from './components/WelcomeSection';
@@ -6,6 +7,30 @@ import NewsLatestCarouselWrapper from './components/NewsLatestCarouselWrapper';
 import PartnersSection from './components/PartnersSection';
 import ScrollReveal from './components/ScrollReveal';
 import ParallaxSection from './components/ParallaxSection';
+
+const description = 'Radio en vivo, podcasts, playlists y comunidad — toda la música electrónica en un solo lugar. Transmitiendo 24/7';
+
+export const metadata: Metadata = {
+  title: 'EDW Radio',
+  description,
+  alternates: {
+    canonical: 'https://edwradio.com/',
+  },
+  openGraph: {
+    type: 'website',
+    title: 'EDW Radio',
+    description,
+    url: 'https://edwradio.com/',
+    siteName: 'edwradio.com',
+    images: ['https://edwradio.com/hero.webp'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'EDW Radio',
+    description,
+    images: ['https://edwradio.com/hero.webp'],
+  },
+};
 
 export default async function Page() {
   const dict = await getDictionary();
