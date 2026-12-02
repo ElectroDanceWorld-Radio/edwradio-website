@@ -70,7 +70,7 @@ export default function Footer({ dict, lang }: FooterProps) {
   const socialLinks = [
     { name: 'facebook', href: 'https://www.facebook.com/electrodanceworldradiotrance/', label: dict.footer.social.facebook },
     { name: 'instagram', href: 'https://www.instagram.com/electrodanceworld.radio', label: dict.footer.social.instagram },
-    { name: 'youtube', href: 'https://www.youtube.com/channel/UCwkCG-P1mgOrouWrYpLfVKQ', label: dict.footer.social.youtube },
+    { name: 'youtube', href: 'https://www.youtube.com/channel/UCwkCG-P1mgOrouWrYpLfVKQ?sub_confirmation=1', label: dict.footer.social.youtube },
     { name: 'odysee', href: 'https://odysee.com/@ElectroDanceWorld', label: dict.footer.social.odysee },
     { name: 'telegram', href: 'https://t.me/ElectroDanceWorld', label: dict.footer.social.telegram },
     { name: 'whatsapp', href: 'https://www.whatsapp.com/channel/0029VaCZkiP8PgsIucMd253y', label: dict.footer.social.whatsapp },
