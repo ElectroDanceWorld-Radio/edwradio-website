@@ -308,12 +308,9 @@ body {
   box-shadow: 0 0 20px rgba(139, 92, 246, 0.3);
 }
 
-/* Grid pattern overlay */
+/* Solid section background */
 .bg-grid-pattern {
-  background-image:
-    linear-gradient(rgba(139, 92, 246, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(139, 92, 246, 0.03) 1px, transparent 1px);
-  background-size: 60px 60px;
+  background-color: #0b0b0c;
 }
 
 /* Card hover effects */
@@ -327,12 +324,9 @@ body {
   border-color: rgba(139, 92, 246, 0.3);
 }
 
-/* Text gradient */
+/* Text color */
 .text-gradient {
-  background: linear-gradient(135deg, #ffffff 0%, #c4b5fd 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: #ffffff;
 }
 
 /* Button styles */
