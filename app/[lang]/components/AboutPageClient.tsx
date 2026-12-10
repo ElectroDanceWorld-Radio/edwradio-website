@@ -21,7 +21,16 @@ interface PersonCardProps {
 function PersonCard({ name, role, location, photo, social, size = 'small' }: PersonCardProps) {
   const isLarge = size === 'large';
   return (
-    <div className="text-center p-6 rounded-xl bg-white/5 border border-purple-500/20 backdrop-blur-sm">
+    <div className="relative text-center p-6 rounded-xl bg-white/5 border border-purple-500/20 backdrop-blur-sm">
+      {social.website && (
+        <a
+          href={social.website}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`Visit ${name}'s website`}
+          className="absolute inset-0 z-0 rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-purple-400 focus-visible:outline-offset-2"
+        />
+      )}
       <div
         className={`mx-auto rounded-full overflow-hidden border-2 border-purple-500/30 mb-4 ${
           isLarge ? 'w-32 h-32' : 'w-24 h-24'
@@ -46,7 +55,14 @@ function PersonCard({ name, role, location, photo, social, size = 'small' }: Per
         </p>
       )}
 
-      <div className="flex justify-center gap-3">
+      <div className="relative z-10 flex justify-center gap-3">
+        {social.website && (
+          <a href={social.website} target="_blank" rel="noopener noreferrer" aria-label="Website" className="text-gray-400 hover:text-purple-400 transition-colors">
+            <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" d="M13.828 10.172a4 4 0 0 0-5.656 0l-3 3a4 4 0 1 0 5.656 5.656l1.5-1.5m-2.156-3.5a4 4 0 0 0 5.656 0l3-3a4 4 0 1 0-5.656-5.656l-1.5 1.5" />
+            </svg>
+          </a>
+        )}
         {social.instagram && (
           <a href={social.instagram} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-purple-400 transition-colors">
             <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">

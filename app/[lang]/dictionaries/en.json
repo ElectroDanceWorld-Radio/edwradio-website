@@ -149,6 +149,7 @@
     "collaborators": "Team",
     "partners": "Collaborators",
     "volunteersList": [
+      { "name": "Daniel Martínez", "role": "Web Developer", "location": "", "photo": "https://avatars.githubusercontent.com/u/113197634", "social": { "website": "https://diskettefox.dev", "github": "https://github.com/DisketteFox" } },
       { "name": "Luisa Belen Morales Hernandez", "role": "USA Zone Partner Lead, Analyst", "location": "Atlanta, USA", "photo": "/luisa.webp", "social": {} },
       { "name": "Manuel Sanchez", "role": "Analyst", "location": "Madrid, Spain", "photo": "/manuel.png", "social": { "facebook": "https://www.facebook.com/stalin.espin/", "instagram": "https://www.instagram.com/mehwolf.11/" } },
       { "name": "Yasmina Durán Soria", "role": "Journalist", "location": "Madrid, Spain", "photo": "/yasmina.jpeg", "social": { "instagram": "https://www.instagram.com/mys_ch/", "linkedin": "https://www.linkedin.com/in/yasmina-duran-soria-306792399/" } },
@@ -161,8 +162,7 @@
       { "name": "Víctor Fernández Rodríguez", "role": "Producer/Marketing", "location": "Madrid, Spain", "photo": "/victor.png", "social": {} },
       { "name": "Romina", "role": "3D Design, Metaverse, 3D Modeler, Admin", "location": "Madrid, Spain", "photo": "/romina.png", "social": { "instagram": "https://www.instagram.com/_j0xter/" } },
       { "name": "Ángel Gómez Baquedano", "role": "Reporter, Analyst, Video", "location": "Madrid, Spain", "photo": "/placeholder.webp", "social": {} },
-      { "name": "Jota (bjota)", "role": "Events Promoter, Analyst", "location": "San Sebastián de los Reyes, Spain", "photo": "/placeholder.webp", "social": {} },
-      { "name": "Daniel Martínez", "role": "Web Developer", "location": "", "photo": "https://avatars.githubusercontent.com/u/113197634", "social": { "github": "https://github.com/DisketteFox" } }
+      { "name": "Jota (bjota)", "role": "Events Promoter, Analyst", "location": "San Sebastián de los Reyes, Spain", "photo": "/placeholder.webp", "social": {} }
     ],
     "collaboratorsList": [
       { "name": "Giovanni Salas", "role": "Analyst, CEO EDW Chile", "location": "Penco, Chile", "photo": "/giovanni.png", "social": {} },
