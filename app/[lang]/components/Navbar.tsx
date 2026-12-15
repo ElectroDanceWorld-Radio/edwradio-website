@@ -14,6 +14,7 @@ interface NavbarProps {
         news: string;
         music: string;
         about: string;
+        join: string;
       };
     };
   };
@@ -40,6 +41,7 @@ export default function Navbar({ dict, lang }: NavbarProps) {
     { href: `${prefix}/news`, label: dict.header.nav.news },
     { href: `${prefix}/music`, label: dict.header.nav.music },
     { href: `${prefix}/about`, label: dict.header.nav.about },
+    { href: `${prefix}/join`, label: dict.header.nav.join },
   ];
 
   return (

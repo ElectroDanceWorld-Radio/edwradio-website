@@ -1,9 +1,11 @@
+import Link from 'next/link';
+import { lang } from 'next/root-params';
 import { getAssetPath } from './getAssetPath';
 import { getDictionary } from '../dictionaries';
 import ParallaxBackground from './ParallaxBackground';
 
 export default async function Hero() {
-  const dict = await getDictionary();
+  const [dict, locale] = await Promise.all([getDictionary(), lang()]);
   return (
     <section className="relative h-[500px] md:h-[650px] w-full flex items-center justify-center overflow-hidden">
       {/* Parallax background */}
@@ -70,6 +72,12 @@ export default async function Hero() {
           <p className="text-lg md:text-2xl lg:text-3xl text-purple-300 leading-snug mt-1 drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">
             {dict.home.taglineSub}
           </p>
+          <Link
+            href={`/${locale}/join`}
+            className="btn-primary inline-flex rounded-xl py-3 px-8 mt-6 text-lg text-white font-bold no-underline items-center gap-3 hover:scale-105 transition-all duration-300"
+          >
+            {dict.header.nav.join}
+          </Link>
         </div>
       </div>
 

@@ -5,8 +5,9 @@
       "home": "Home",
       "products": "Products",
       "news": "News",
-      "music": "Listen to us",
-      "about": "About"
+      "music": "Listen",
+      "about": "About",
+      "join": "Join"
     }
   },
   "home": {
@@ -147,7 +148,7 @@
     ],
     "volunteers": "Volunteers",
     "collaborators": "Team",
-    "partners": "Collaborators",
+    "partners": "Partners",
     "volunteersList": [
       { "name": "Daniel Martínez", "role": "Web Developer", "location": "", "photo": "https://avatars.githubusercontent.com/u/113197634", "social": { "website": "https://diskettefox.dev", "github": "https://github.com/DisketteFox" } },
       { "name": "Luisa Belen Morales Hernandez", "role": "USA Zone Partner Lead, Analyst", "location": "Atlanta, USA", "photo": "/luisa.webp", "social": {} },
@@ -174,7 +175,7 @@
       { "name": "Georgina Zinno", "role": "Journalist", "location": "Amsterdam, Netherlands", "photo": "/georgina.png", "social": {} },
       { "name": "Caodin", "role": "Volunteer", "location": "Maspalomas, Spain", "photo": "/caodin.png", "social": {} },
       { "name": "Laura Calzadilla Benavente", "role": "Volunteer", "location": "Cartagena, Spain", "photo": "/laura.png", "social": {} },
-      { "name": "Banesa Mejia", "role": "Legal Volunteer", "location": "Mexico City, Mexico", "photo": "/banesa.png", "social": {} },
+      { "name": "Banesa Mejia", "role": "Legal Volunteer", "location": "Mexico City, Mexico", "photo": "/placeholder.webp", "social": {} },
       { "name": "Fernando Villaseñor", "role": "Coordination, Legal", "location": "Madrid, Spain", "photo": "/fernando.png", "social": {} }
     ],
     "partnersList": [

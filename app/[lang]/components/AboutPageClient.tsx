@@ -1,6 +1,3 @@
-'use client';
-
-import { Tabs, TabPanel } from './Tabs';
 import { getAssetPath } from './getAssetPath';
 
 function getPhoto(photoPath: string): string {
@@ -186,24 +183,12 @@ interface AboutPageClientProps {
       stats: { value: string; label: string }[];
       donate: string;
       donateLink: string;
-      join: string;
-      joinLink: string;
-      joinVolunteer: string;
-      joinVolunteerLink: string;
-      joinUs: string;
-      djBenefits: string;
-      djBenefitsList: string[];
-      volunteerBenefits: string;
-      volunteerBenefitsList: string[];
-      joinNow: string;
       founders: string;
       foundersList: { name: string; role: string; location: string; photo: string; social: SocialLinks }[];
       volunteers: string;
       volunteersList: { name: string; role: string; location: string; photo: string; social: SocialLinks }[];
       collaborators: string;
       collaboratorsList: { name: string; role: string; location: string; photo: string; social: SocialLinks }[];
-      partners: string;
-      partnersList: { name: string; role: string; location: string; photo: string; social: SocialLinks }[];
     };
   };
 }
@@ -211,20 +196,17 @@ interface AboutPageClientProps {
 export default function AboutPageClient({ dict }: AboutPageClientProps) {
   const { aboutPage } = dict;
 
-  const tabs = [
-    { id: 'mission', label: aboutPage.whoAreWe },
-    { id: 'join', label: aboutPage.joinUs },
-    { id: 'team', label: aboutPage.collaborators },
-    { id: 'partners', label: aboutPage.partners },
-  ];
-
   return (
     <section className="py-[50px] bg-grid-pattern relative overflow-hidden">
       <div className="max-w-6xl mx-auto px-4 relative z-10">
-        <Tabs tabs={tabs} defaultTab="mission">
+        <div className="animate-fade-in-up">
+          <div className="text-center mb-8">
+            <h2 className="text-2xl md:text-4xl font-bold text-gradient mb-3 title-bg">
+              {aboutPage.whoAreWe}
+            </h2>
+            <div className="section-divider max-w-xs mx-auto" />
+          </div>
 
-          {/* ===== MISSION TAB ===== */}
-          <TabPanel tabId="mission">
             {/* Paragraphs */}
             <div className="space-y-6">
               {aboutPage.paragraphs.map((paragraph, index) => (
@@ -263,174 +245,78 @@ export default function AboutPageClient({ dict }: AboutPageClientProps) {
                 {aboutPage.donate}
               </a>
             </div>
-          </TabPanel>
 
-          {/* ===== JOIN US TAB ===== */}
-          <TabPanel tabId="join">
-            {/* DJ Benefits */}
-            <div className="mb-16">
-              <div className="text-center mb-8">
-                <h3 className="text-2xl md:text-3xl font-bold text-gradient mb-3 title-bg">
-                  {aboutPage.djBenefits}
-                </h3>
-                <div className="section-divider max-w-xs mx-auto" />
+            {/* Team */}
+            <div className="mt-16">
+              {/* Founders */}
+              <div className="mb-16">
+                <div className="text-center mb-8">
+                  <h3 className="text-2xl md:text-3xl font-bold text-gradient mb-3 title-bg">
+                    {aboutPage.founders}
+                  </h3>
+                  <div className="section-divider max-w-xs mx-auto" />
+                </div>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                  {aboutPage.foundersList.map((founder, index) => (
+                    <PersonCard
+                      key={index}
+                      name={founder.name}
+                      role={founder.role}
+                      location={founder.location}
+                      photo={founder.photo}
+                      social={founder.social as SocialLinks}
+                      size="large"
+                    />
+                  ))}
+                </div>
               </div>
-              <ul className="space-y-4 max-w-3xl mx-auto">
-                {aboutPage.djBenefitsList.map((benefit, index) => (
-                  <li key={index} className="flex items-start gap-3 text-gray-300">
-                    <span className="text-purple-400 mt-1 flex-shrink-0">
-                      <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
-                        <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                      </svg>
-                    </span>
-                    <span>{benefit}</span>
-                  </li>
-                ))}
-              </ul>
-              <div className="flex justify-center mt-8">
-                <a
-                  href={aboutPage.joinLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-xl py-4 px-10 text-lg text-white font-bold no-underline border-2 border-purple-500 hover:bg-purple-500/30 transition-all duration-300 flex items-center gap-3 hover:scale-105"
-                >
-                  <svg xmlns="http://www.w3.org/2000/svg" className="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
-                  </svg>
-                  {aboutPage.joinNow}
-                </a>
-              </div>
-            </div>
 
-            {/* Volunteer Benefits */}
-            <div>
-              <div className="text-center mb-8">
-                <h3 className="text-2xl md:text-3xl font-bold text-gradient mb-3 title-bg">
-                  {aboutPage.volunteerBenefits}
-                </h3>
-                <div className="section-divider max-w-xs mx-auto" />
+              {/* Volunteers */}
+              <div className="mb-16">
+                <div className="text-center mb-8">
+                  <h3 className="text-2xl md:text-3xl font-bold text-gradient mb-3 title-bg">
+                    {aboutPage.volunteers}
+                  </h3>
+                  <div className="section-divider max-w-xs mx-auto" />
+                </div>
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+                  {aboutPage.volunteersList.map((volunteer, index) => (
+                    <PersonCard
+                      key={index}
+                      name={volunteer.name}
+                      role={volunteer.role}
+                      location={volunteer.location}
+                      photo={volunteer.photo}
+                      social={volunteer.social as SocialLinks}
+                    />
+                  ))}
+                </div>
               </div>
-              <ul className="space-y-4 max-w-3xl mx-auto">
-                {aboutPage.volunteerBenefitsList.map((benefit, index) => (
-                  <li key={index} className="flex items-start gap-3 text-gray-300">
-                    <span className="text-purple-400 mt-1 flex-shrink-0">
-                      <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
-                        <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                      </svg>
-                    </span>
-                    <span>{benefit}</span>
-                  </li>
-                ))}
-              </ul>
-              <div className="flex justify-center mt-8">
-                <a
-                  href={aboutPage.joinVolunteerLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-xl py-4 px-10 text-lg text-white font-bold no-underline border-2 border-purple-500 hover:bg-purple-500/30 transition-all duration-300 flex items-center gap-3 hover:scale-105"
-                >
-                  <svg xmlns="http://www.w3.org/2000/svg" className="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
-                  </svg>
-                  {aboutPage.joinNow}
-                </a>
-              </div>
-            </div>
-          </TabPanel>
 
-          {/* ===== TEAM TAB ===== */}
-          <TabPanel tabId="team">
-            {/* Founders */}
-            <div className="mb-16">
-              <div className="text-center mb-8">
-                <h3 className="text-2xl md:text-3xl font-bold text-gradient mb-3 title-bg">
-                  {aboutPage.founders}
-                </h3>
-                <div className="section-divider max-w-xs mx-auto" />
+              {/* Collaborators */}
+              <div>
+                <div className="text-center mb-8">
+                  <h3 className="text-2xl md:text-3xl font-bold text-gradient mb-3 title-bg">
+                    {aboutPage.collaborators}
+                  </h3>
+                  <div className="section-divider max-w-xs mx-auto" />
+                </div>
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+                  {aboutPage.collaboratorsList.map((collaborator, index) => (
+                    <PersonCard
+                      key={index}
+                      name={collaborator.name}
+                      role={collaborator.role}
+                      location={collaborator.location}
+                      photo={collaborator.photo}
+                      social={collaborator.social as SocialLinks}
+                    />
+                  ))}
+                </div>
               </div>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                {aboutPage.foundersList.map((founder, index) => (
-                  <PersonCard
-                    key={index}
-                    name={founder.name}
-                    role={founder.role}
-                    location={founder.location}
-                    photo={founder.photo}
-                    social={founder.social as SocialLinks}
-                    size="large"
-                  />
-                ))}
-              </div>
-            </div>
 
-            {/* Volunteers */}
-            <div className="mb-16">
-              <div className="text-center mb-8">
-                <h3 className="text-2xl md:text-3xl font-bold text-gradient mb-3 title-bg">
-                  {aboutPage.volunteers}
-                </h3>
-                <div className="section-divider max-w-xs mx-auto" />
-              </div>
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-                {aboutPage.volunteersList.map((volunteer, index) => (
-                  <PersonCard
-                    key={index}
-                    name={volunteer.name}
-                    role={volunteer.role}
-                    location={volunteer.location}
-                    photo={volunteer.photo}
-                    social={volunteer.social as SocialLinks}
-                  />
-                ))}
-              </div>
             </div>
-
-            {/* Collaborators */}
-            <div>
-              <div className="text-center mb-8">
-                <h3 className="text-2xl md:text-3xl font-bold text-gradient mb-3 title-bg">
-                  {aboutPage.collaborators}
-                </h3>
-                <div className="section-divider max-w-xs mx-auto" />
-              </div>
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-                {aboutPage.collaboratorsList.map((collaborator, index) => (
-                  <PersonCard
-                    key={index}
-                    name={collaborator.name}
-                    role={collaborator.role}
-                    location={collaborator.location}
-                    photo={collaborator.photo}
-                    social={collaborator.social as SocialLinks}
-                  />
-                ))}
-              </div>
-            </div>
-          </TabPanel>
-
-          {/* ===== PARTNERS TAB ===== */}
-          <TabPanel tabId="partners">
-            <div className="text-center mb-8">
-              <h3 className="text-2xl md:text-3xl font-bold text-gradient mb-3 title-bg">
-                {aboutPage.partners}
-              </h3>
-              <div className="section-divider max-w-xs mx-auto" />
-            </div>
-            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-              {aboutPage.partnersList.map((partner, index) => (
-                <PartnerCard
-                  key={index}
-                  name={partner.name}
-                  role={partner.role}
-                  location={partner.location}
-                  photo={partner.photo}
-                  social={partner.social as SocialLinks}
-                />
-              ))}
-            </div>
-          </TabPanel>
-
-        </Tabs>
+        </div>
       </div>
     </section>
   );

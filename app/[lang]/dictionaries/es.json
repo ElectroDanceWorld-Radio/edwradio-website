@@ -6,7 +6,8 @@
       "products": "Productos",
       "news": "Noticias",
       "music": "Escúchanos",
-      "about": "Sobre nosotros"
+      "about": "Sobre nosotros",
+      "join": "Únete"
     }
   },
   "home": {
@@ -147,7 +148,7 @@
     ],
     "volunteers": "Voluntarios",
     "collaborators": "Equipo",
-    "partners": "Colaboradores",
+    "partners": "Socios",
     "volunteersList": [
       { "name": "Daniel Martínez", "role": "Desarrollador web", "location": "", "photo": "https://avatars.githubusercontent.com/u/113197634", "social": { "website": "https://diskettefox.dev", "github": "https://github.com/DisketteFox" } },
       { "name": "Luisa Belen Morales Hernandez", "role": "Socia Jefa Zona USA, Analista", "location": "Atlanta, USA", "photo": "/luisa.webp", "social": {} },
@@ -169,12 +170,12 @@
       { "name": "Leya", "role": "Diseño", "location": "La Habana, Cuba", "photo": "/placeholder.webp", "social": {} },
       { "name": "Sara Bermúdez Hernández", "role": "Periodista", "location": "Madrid, España", "photo": "/sara.jpeg", "social": {} },
       { "name": "Noelia Seoane García", "role": "RRHH", "location": "Madrid, España", "photo": "/noelia.png", "social": {} },
-      { "name": "Luis Tapia", "role": "marketing, Diseño", "location": "Ciudad de México, México", "photo": "/luis.png", "social": {} },
+      { "name": "Luis Tapia", "role": "Marketing, Diseño", "location": "Ciudad de México, México", "photo": "/luis.png", "social": {} },
       { "name": "Yocelin Serrano", "role": "Diseño", "location": "Madrid, España", "photo": "/yocelin.png", "social": {} },
       { "name": "Georgina Zinno", "role": "Periodista", "location": "Ámsterdam, Holanda", "photo": "/georgina.png", "social": {} },
-      { "name": "Caodin", "role": "Voluntaria", "location": "Maspalomas, España", "photo": "/caodin.png", "social": {} },
+      { "name": "Caodin", "role": "Voluntaria", "location": "Maspalomas, España", "photo": "/placeholder.webp", "social": {} },
       { "name": "Laura Calzadilla Benavente", "role": "Voluntaria", "location": "Cartagena, España", "photo": "/laura.png", "social": {} },
-      { "name": "Banesa Mejia", "role": "Legal Voluntaria", "location": "Ciudad de México, México", "photo": "/banesa.png", "social": {} },
+      { "name": "Banesa Mejia", "role": "Legal Voluntaria", "location": "Ciudad de México, México", "photo": "/placeholder.webp", "social": {} },
       { "name": "Fernando Villaseñor", "role": "Coordinación, Legal", "location": "Madrid, España", "photo": "/fernando.png", "social": {} }
     ],
     "partnersList": [
