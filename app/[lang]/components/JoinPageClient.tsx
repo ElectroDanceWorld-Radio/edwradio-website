@@ -8,9 +8,11 @@ interface JoinPageClientProps {
     aboutPage: {
       joinUs: string;
       join: string;
-      joinVolunteer: string[];
+      joinVolunteer: string;
       joinLink: string;
       joinVolunteerLink: string;
+      djBenefitsList: string[];
+      joinNow: string;
       volunteerBenefits: string;
       volunteerBenefitsList: string[];
     };
