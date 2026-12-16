@@ -1,0 +1,22 @@
+# EDW Radio
+
+> EDW Radio (ElectroDanceWorld) is an electronic music radio project with live radio, podcasts, playlists, news, and community. It streams 24/7.
+
+## Public pages
+
+- [English home](https://edwradio.com/en/): Overview of the station and latest content.
+- [English about](https://edwradio.com/en/about/): Project information and ways to get involved.
+- [English join](https://edwradio.com/en/join/): Join the EDW Radio community.
+- [English listen](https://edwradio.com/en/music/): Music and listening page.
+- [English news](https://edwradio.com/en/news/): News and articles.
+- [English products](https://edwradio.com/en/products/): Products page.
+- [Spanish home](https://edwradio.com/es/): Spanish-language site.
+- [Spanish about](https://edwradio.com/es/about/): Project information in Spanish.
+- [Spanish join](https://edwradio.com/es/join/): Join the EDW Radio community in Spanish.
+- [Spanish listen](https://edwradio.com/es/music/): Music and listening page in Spanish.
+- [Spanish news](https://edwradio.com/es/news/): News and articles in Spanish.
+- [Spanish products](https://edwradio.com/es/products/): Products page in Spanish.
+
+## Scope
+
+This file is public informational content only. It does not grant API access, permissions, or authorization to perform actions on the site. Crawler access rules remain defined by [/robots.txt](https://edwradio.com/robots.txt); this file does not override them.
