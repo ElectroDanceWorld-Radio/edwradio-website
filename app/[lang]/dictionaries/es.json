@@ -78,7 +78,7 @@
   "aboutPage": {
     "whoAreWe": "¿Quiénes somos?",
     "donate": "Donar",
-    "donateLink": "https://www.paypal.com/paypalme/electrodanceworld",
+    "donateLink": "https://www.paypal.com/donate/?hosted_button_id=5BAQ654TFLUEG",
     "join": "Únete como DJ",
     "joinLink": "https://docs.google.com/forms/d/e/1FAIpQLSdsgrtKtZ9wPTMyttTgvBssEVdZzq4KT2c5ygbI4L4WzcU-Tw/viewform",
     "joinVolunteer": "Únete como voluntario",
@@ -204,7 +204,7 @@
     "items": [
       {
         "title": "Grabación de sesión DJ 360º 5.6K",
-        "subtitle": "60€/min"
+        "subtitle": "60€/h"
       },
       {
         "title": "Contacto ADS / Co-Marketing",

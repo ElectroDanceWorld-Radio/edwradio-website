@@ -78,7 +78,7 @@
   "aboutPage": {
     "whoAreWe": "Who are we?",
     "donate": "Donate",
-    "donateLink": "https://www.paypal.com/paypalme/electrodanceworld",
+    "donateLink": "https://www.paypal.com/donate/?hosted_button_id=5BAQ654TFLUEG",
     "join": "Join as a DJ",
     "joinLink": "https://docs.google.com/forms/d/e/1FAIpQLSdXaDsFXTOJefSkYOxxsz2T9esfl0TUzguqp_rlGaq6OGS26w/viewform",
     "joinVolunteer": "Join as a volunteer",
@@ -204,7 +204,7 @@
     "items": [
       {
         "title": "360° 5.6K DJ Session Recording",
-        "subtitle": "€60/min"
+        "subtitle": "€60/h"
       },
       {
         "title": "ADS / Co-Marketing Contact",
