@@ -1,21 +1,10 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import AudioPlayer from "./components/AudioPlayer";
 import MatomoTracker from "./components/MatomoTracker";
 import { getDictionary } from "./dictionaries";
 import "../globals.css";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -34,7 +23,7 @@ export default async function RootLayout({ children, params }: LayoutProps<'/[la
   return (
     <html
       lang={lang}
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className="h-full antialiased"
     >
       <head>
         <meta httpEquiv="X-Content-Type-Options" content="nosniff" />
